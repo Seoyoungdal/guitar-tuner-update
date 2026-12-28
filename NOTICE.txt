@@ -1,0 +1,51 @@
+GUITAR TUNER FIRMWARE: NOTICES
+This file belongs to tuner-2026122804.bin. The full licence texts are in the folder "licenses".
+
+1. THE ARDUINO CORE (GNU LGPL 2.1)
+The firmware uses the Arduino core for the ESP32, version 3.2.1, with its libraries AsyncUDP, DNSServer, FS, Network,
+Preferences, SPI, WebServer, WiFi and Wire. The library and its use are covered by the GNU Lesser General Public
+License, version 2.1 or later (licenses/LGPL-2.1.txt). It is used unmodified.
+Copyright (c) Arduino LLC and the Arduino team, Nicholas Zambetti, David A. Mellis, Hernando Barragan, Ivan Grokhotkov,
+Hristo Gochkov, Markus Sattler, Adrian McEwen, Espressif Systems (Shanghai) CO LTD and others named in its files.
+
+You may change the library, link the firmware again and install it on your own tuner. relink-2026122804.zip holds the
+source of the library, the object files of the tuner program and a script that puts them together; README.txt in it
+explains how.
+
+2. TERMS FOR THE FIRMWARE ITSELF
+The tuner program is not open source and its source code is not published. You may install and use it on a tuner.
+You may modify the firmware for your own use, and reverse engineer it to debug such modifications. Nothing here limits
+the rights that the licences below give you in their own parts. The program comes without any warranty, as far as the
+law allows.
+
+3. OTHER PARTS
+Part                                             Licence                          Text in "licenses"
+ESP-IDF 5.4 and Espressif components, with the   Apache-2.0                       Apache-2.0.txt
+  Wi-Fi, radio and coexistence libraries, which
+  Espressif supplies as object code only
+  Copyright (c) 2015-2025 Espressif Systems (Shanghai) CO LTD
+Mbed TLS, Copyright The Mbed TLS Contributors    Apache-2.0 (chosen of two)       Apache-2.0.txt
+FreeRTOS kernel                                  MIT                              MIT-FreeRTOS.txt
+lwIP                                             BSD                              BSD-lwIP.txt
+wpa_supplicant                                   BSD                              BSD-wpa_supplicant.txt
+FreeBSD net80211                                 BSD                              BSD-net80211.txt
+TLSF memory allocator                            BSD                              BSD-tlsf.txt
+protobuf-c                                       BSD                              BSD-protobuf-c.txt
+cJSON                                            MIT                              MIT-cJSON.txt
+http_parser                                      MIT                              MIT-http_parser.txt
+QR code generator, Project Nayuki                MIT                              MIT-qrcodegen.txt
+Xtensa HAL, Tensilica                            MIT                              MIT-Xtensa-HAL.txt
+UDP interface in the Arduino core                MIT                              MIT-Arduino-Udp.txt
+ES8311 loudspeaker set-up, after Espressif        Apache-2.0                       Apache-2.0.txt
+ES7210 microphone set-up, after Espressif        MIT                              MIT-Espressif-ES7210.txt
+base64 in the Arduino core                       public domain                    libb64-public-domain.txt
+Newlib C library                                 BSD and similar                  newlib.txt
+GCC run-time libraries (libgcc, libstdc++)       GPL-3.0 with GCC run-time        GCC-GPL-3.0.txt,
+                                                   library exception 3.1            GCC-runtime-exception-3.1.txt
+Mozilla list of root certificates                MPL-2.0                          MPL-2.0.txt
+  Source: https://github.com/espressif/esp-idf/tree/v5.4.2/components/mbedtls/esp_crt_bundle
+GFX Library for Arduino                          BSD                              BSD-GFX-Library-for-Arduino.txt
+Fonts Arimo, Inter, Noto Sans KR and Rubik,      SIL Open Font License 1.1        OFL-*.txt
+  as pictures of the characters that are used
+
+This product includes software developed by the parties named above. Their names are not used to promote it.

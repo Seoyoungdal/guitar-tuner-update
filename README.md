@@ -14,4 +14,9 @@
 
 - `version.txt`: 최신 버전의 번호, 크기, 확인용 값
 - `tuner-….bin`: 튜너 프로그램
-- `licenses`: 함께 쓴 글꼴과 화면 라이브러리의 사용 조건
+- `NOTICE.txt`: 함께 쓴 프로그램과 글꼴의 저작권, 사용 조건
+- `licenses`: 그 사용 조건의 원문
+- `relink-….zip`: LGPL 라이브러리를 직접 고쳐서 펌웨어를 다시 만들 수 있는 파일 묶음
+
+이 펌웨어에는 GNU LGPL 2.1을 따르는 Arduino core for ESP32가 들어 있습니다. 자세한 내용은 `NOTICE.txt`에 있습니다.
+This firmware uses the Arduino core for the ESP32, which is covered by the GNU LGPL 2.1. See `NOTICE.txt`.
