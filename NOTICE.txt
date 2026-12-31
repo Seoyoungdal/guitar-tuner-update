@@ -1,5 +1,5 @@
 GUITAR TUNER FIRMWARE: NOTICES
-This file belongs to tuner-2026123005.bin. The full licence texts are in the folder "licenses".
+This file belongs to tuner-2026123101.bin. The full licence texts are in the folder "licenses".
 
 1. THE ARDUINO CORE (GNU LGPL 2.1)
 The firmware uses the Arduino core for the ESP32, version 3.2.1, with its libraries AsyncUDP, DNSServer, FS, Network,
@@ -8,7 +8,7 @@ License, version 2.1 or later (licenses/LGPL-2.1.txt). It is used unmodified.
 Copyright (c) Arduino LLC and the Arduino team, Nicholas Zambetti, David A. Mellis, Hernando Barragan, Ivan Grokhotkov,
 Hristo Gochkov, Markus Sattler, Adrian McEwen, Espressif Systems (Shanghai) CO LTD and others named in its files.
 
-You may change the library, link the firmware again and install it on your own tuner. relink-2026123005.zip holds the
+You may change the library, link the firmware again and install it on your own tuner. relink-2026123101.zip holds the
 source of the library, the object files of the tuner program and a script that puts them together; README.txt in it
 explains how.
 
